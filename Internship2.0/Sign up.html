@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up</title>
+
+    <link rel="stylesheet" href="Sign up.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <h1>Web Tech Practice</h1>
+
+        <ul>
+
+            <li><a href="Landing page.html">Home</a></li>
+
+            <li><a href="#">Services</a></li>
+
+            <li><a href="#">Theme</a></li>
+
+            <li><a href="Login.html">Login</a></li>
+
+            <li>
+                <a href="Sign up.html">
+                    <button type="button">Sign Up</button>
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+
+<div class="container">
+
+    <div class="signup-box">
+
+        <h1>Create Your Account</h1>
+
+        <p>Sign up to access your dashboard.</p>
+
+        <form id="signupForm">
+
+            <div class="row">
+
+                <div class="input-box">
+
+                    <label>First Name</label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        placeholder="Enter First Name"
+                    >
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Last Name</label>
+
+                    <input
+                        type="text"
+                        id="lastName"
+                        placeholder="Enter Last Name"
+                    >
+
+                </div>
+
+            </div>
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                id="signupEmail"
+                placeholder="Enter your email"
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                id="signupPassword"
+                placeholder="Enter Password"
+            >
+
+            <label>Confirm Password</label>
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+            >
+
+            <small>
+                Password must contain at least 8 characters.
+            </small>
+
+            <div class="terms">
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                    >
+
+                    I agree to the Terms & Conditions
+
+                </label>
+
+            </div>
+
+            <button
+                class="signupBtn"
+                type="submit">
+
+                Create Account
+
+            </button>
+
+        </form>
+
+        <p class="bottom">
+
+            Already have an account?
+
+            <a href="Login.html">
+
+                Sign In
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="JAVASCRIPT.js"></script>
+
+</body>
+</html>

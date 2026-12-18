@@ -1,0 +1,151 @@
+body{
+   background-color: #f4f7f6;
+   
+}
+
+.dashboard{
+    background-color: white;
+    width:16%;
+    height:950px;
+    border-right:0.5px solid #00cba9;
+    float: left;
+
+}
+
+#user{
+    background-color: #0A2463;
+    width:35px;
+    height:35px;
+    padding: 8px;
+    border-radius: 15px;
+    border:1px solid #0A2463;
+    float: left;
+    margin-top: 15px;
+}
+
+h4{
+    text-align: center;
+    margin-top: 7px;
+    color: white;
+
+}
+
+
+hr{
+    width:100%;
+    border:0.4px solid  #00cba9;
+    
+}
+
+#para1{
+    float: right;
+   margin-right:8px;
+   margin-top: 15px;
+}
+
+#p1{
+    margin-left: 15px;
+}
+
+#para1 span{ 
+    font-size:18px ;
+    font-weight: 550;
+}
+
+#para1 label{ 
+    font-size:18px ;
+    font-weight: 550;
+}
+
+
+
+#menuactive{
+   color: black;
+   border:1px solid #00cba9;
+   border-left: 4px solid #00cba9;
+   padding-right:50px;
+   padding-bottom:10px;
+   padding-top:10px;
+   padding-left: 20px;
+   border-radius:10px;
+   margin-left: 10px;
+   text-decoration: none;
+   background-color: #f4f7f6;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+#menuactive:hover{
+    transform: scale(1.05);
+}
+
+#menu{
+   color: black;
+   text-decoration: none;
+   margin-left:35px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+#menu:hover{
+    transform: scale(1.2);
+}
+
+#sign{
+    margin-top:250px ;
+}
+
+.head{
+  float:left;
+    width: 83%;
+    height: 50px;
+    padding:5px;
+    background-color:  #0A2463;
+}
+
+
+.heding{
+    color: white;
+    margin-left: 30px;
+    font-weight:400;
+    font-size:17px;
+}
+
+.Pbox{
+   background-color: white;
+    margin-top: 70px;
+    margin-left: 40px;
+    width: 90%;
+    height:730px;
+    padding: 10px;
+    border-radius: 20px; 
+    border: 2px solid #00cba9;
+    border-top: 5px solid #00cba9;
+}
+
+h2{
+    margin-left: 40px
+}
+
+.p1{
+    margin-left: 43px;
+    font-size:19px;
+}
+
+.p2{
+    margin-left: 50px;
+}
+ 
+ .name div{
+    border: 1px solid #00cba9;
+    width: 900px;
+    padding:10px;
+    margin-left: 50px;
+    border-radius: 10px;
+    background-color: #f4f7f6;
+ }
+
+.email p{
+    width: 900px;
+    margin-left: 60px;
+}

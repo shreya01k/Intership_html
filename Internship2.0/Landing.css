@@ -1,0 +1,311 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+    color:#222;
+}
+
+/*  NAVBAR*/
+
+header{
+    background:#132c73;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+nav h1{
+    color:#fff;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:18px;
+    align-items:center;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+}
+
+nav button{
+    background:#42d7c6;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+nav button:hover{
+    background:#21c7b5;
+}
+
+/* HERO  */
+
+.hero{
+    width:90%;
+    margin:70px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.left{
+    flex:1;
+}
+
+.left h2{
+    font-size:42px;
+    color:#132c73;
+    margin-bottom:20px;
+    line-height:1.3;
+}
+
+.left p{
+    font-size:17px;
+    color:#555;
+    line-height:1.8;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.signupBtn,
+.loginBtn{
+
+    padding:12px 24px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.signupBtn{
+
+    border:none;
+    background:#42d7c6;
+    color:white;
+}
+
+.loginBtn{
+
+    margin-left:10px;
+    border:2px solid #42d7c6;
+    background:white;
+    color:#132c73;
+}
+
+/*  RIGHT CARD  */
+
+.right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.card{
+    width:420px;
+    background:#fff;
+    border-radius:18px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    border:2px solid #42d7c6;
+    text-align:center;
+}
+
+.card h2{
+    color:#132c73;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.8;
+}
+
+/*  ABOUT  */
+
+.about{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.about h2{
+    font-size:35px;
+    color:#132c73;
+    margin-bottom:20px;
+}
+
+.about p{
+    width:70%;
+    margin:auto;
+    color:#555;
+    line-height:1.8;
+}
+
+.features{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.feature{
+    background:#fff;
+    padding:18px;
+    border-radius:12px;
+    border:1px solid #d8f4f0;
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+/*  INCLUDED  */
+
+.include{
+    width:90%;
+    margin:80px auto;
+}
+
+.include h2{
+    text-align:center;
+    color:#132c73;
+    font-size:35px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.box{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #d9eeee;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.box h3{
+    margin-bottom:12px;
+    color:#132c73;
+}
+
+.box p{
+    color:#666;
+    line-height:1.6;
+}
+
+/*  FOOTER  */
+
+footer{
+    margin-top:80px;
+    background:#132c73;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/*RESPONSIVE */
+
+@media(max-width:992px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .buttons{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .loginBtn{
+        margin-left:0;
+    }
+
+    .card{
+        width:100%;
+        max-width:450px;
+    }
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .about p{
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .left h2{
+        font-size:32px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    nav h1{
+        font-size:22px;
+    }
+
+    .left h2{
+        font-size:28px;
+    }
+
+    .left p{
+        font-size:15px;
+    }
+
+    .signupBtn,
+    .loginBtn{
+        width:100%;
+    }
+
+}
